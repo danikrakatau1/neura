@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="meow-title">
+  <title id="meow-title">Tanda kucing MEOW</title>
+  <g fill="none" stroke="#d8b878" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 28V12l13 8c3-1.4 6-2 9-2s6 .6 9 2l13-8v16c0 15-10 24-22 24S10 43 10 28Z"/>
+    <path d="M15 18l6 5M49 18l-6 5"/>
+    <path d="M22 30c2-3 5-3 7 0M35 30c2-3 5-3 7 0"/>
+    <path d="M32 39c-2 4-5 4-7 1M32 39c2 4 5 4 7 1"/>
+    <path d="M9 33h8M9 39h7M55 33h-8M55 39h-7"/>
+  </g>
+  <path d="M29 35h6l-3 3z" fill="#f5e0b0"/>
+</svg>

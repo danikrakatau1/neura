@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Perbandingan NEURA, Sebelum dan Sesudah antislop</title>
+<meta name="description" content="Audit antislop mode AFTER pada website NEURA. Temuan, bukti, dan perbandingan anteseden."><style>
+:root{color-scheme:light;--bg:#f4f1ea;--ink:#1b1a17;--muted:#59564f;--line:#d4cfc4;--accent:#8a5a1f;--panel:#fffdf8;--display:'Cormorant Garamond',Georgia,serif;--mono:ui-monospace,monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,sans-serif;line-height:1.65}button,a{cursor:pointer}:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{width:min(1100px,90vw);margin:auto}header{padding:26px 0;border-bottom:1px solid var(--line)}h1{font-family:var(--display);font-size:clamp(2.4rem,5vw,4rem);line-height:1.05;margin:14px 0 8px}h2{font-family:var(--display);font-size:2rem;margin:0 0 12px}h3{font-size:1rem;margin:0}.kicker{font-family:var(--mono);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent)}main{padding:50px 0 90px}.intro{font-size:1.1rem;color:var(--muted);max-width:68ch}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:40px 0}.pane{border:1px solid var(--line);background:var(--panel);border-radius:6px;overflow:hidden}.pane header{padding:12px 16px;display:flex;justify-content:space-between;align-items:center;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase}.pane iframe{width:100%;height:560px;border:0;display:block;background:#06070b}.old header{background:#efe6d8}.new header{background:#e4efe9}
+table{width:100%;border-collapse:collapse;margin-top:26px;background:var(--panel)}th,td{text-align:left;padding:14px;border-bottom:1px solid var(--line);vertical-align:top;font-size:.92rem}th{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:600}.pill{font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--accent);border-radius:3px;padding:3px 7px;color:var(--accent);white-space:nowrap}
+.report{margin-top:50px;background:var(--panel);border:1px solid var(--line);padding:26px;border-radius:6px}.report ul{margin:12px 0 0;padding-left:20px}.report li{margin-bottom:8px}.note{font-size:.85rem;color:var(--muted);margin-top:20px}footer{padding:30px 0;border-top:1px solid var(--line);font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.pane iframe{height:460px}th,td{padding:10px;font-size:.82rem}}
+</style></head>
+<body>
+<header><div class="wrap"><div class="kicker">NEURA, audit AFTER</div><h1>Sebelum dan sesudah aturan antislop</h1><p class="intro">Dua versi halaman yang sama. Kiri adalah arsip versi lama. Kanan adalah versi yang sekarang tayang, dengan logo kucing MEOW. Keduanya bisa diklik dan gulir sendiri.</p></div></header>
+<main class="wrap">
+<div class="grid">
+<section class="pane old" aria-label="Versi sebelum"><header><span>Sebelum, arsip</span><span>tanpa filter</span></header><iframe width="100%" height="560" src="before/index.html" title="Arsip NEURA versi sebelum" loading="lazy"></iframe></section>
+<section class="pane new" aria-label="Versi sesudah"><header><span>Sesudah, live</span><span>logo MEOW</span></header><iframe width="100%" height="560" src="index.html" title="NEURA versi sekarang" loading="lazy"></iframe></section>
+</div>
+<section aria-labelledby="temuan"><div class="kicker">Temuan</div><h2 id="temuan">Yang berubah setelah logo MEOW disetujui</h2>
+<table><thead><tr><th>Aturan</th><th>Sebelum</th><th>Sesudah</th><th>Status</th></tr></thead><tbody>
+<tr><td>R-23, identitas visual</td><td>Mark generik tanpa konfirmasi</td><td>Logo kucing MEOW disetujui, dipakai di semua halaman</td><td><span class="pill">diperbaiki</span></td></tr>
+<tr><td>R-02, tanda hubung panjang</td><td>37 kemunculan di lima halaman</td><td>0 kemunculan di draf</td><td><span class="pill">diperbaiki</span></td></tr>
+<tr><td>R-17, angka tanpa sumber</td><td>7 penghitung di beranda</td><td>0 penghitung, statistik dihapus</td><td><span class="pill">diperbaiki</span></td></tr>
+<tr><td>R-17, skor model buatan</td><td>Bar persentase pada tujuh model</td><td>Bar dihapus, deskripsi tetap</td><td><span class="pill">diperbaiki</span></td></tr>
+<tr><td>R-19, gerak tanpa tujuan</td><td>Marquee tanpa kontrol jeda</td><td>Marquee dihapus</td><td><span class="pill">diperbaiki</span></td></tr>
+<tr><td>R-08, panah dekoratif</td><td>Panah di hampir setiap tombol</td><td>Tanpa panah</td><td><span class="pill">diperbaiki</span></td></tr>
+<tr><td>R-32, fokus keyboard</td><td>outline:none pada input</td><td>Fokus terlihat di semua kontrol</td><td><span class="pill">diperbaiki</span></td></tr>
+<tr><td>R-39, skip link dan label menu</td><td>Tidak ada</td><td>Ada skip link, aria-expanded, aria-controls</td><td><span class="pill">diperbaiki</span></td></tr>
+<tr><td>R-37, arah desain</td><td>Tidak ada DESIGN.md</td><td>DESIGN.md dengan dial ENERGY 2, RHYTHM 2, MOTION 2</td><td><span class="pill">diperbaiki</span></td></tr>
+<tr><td>R-13, cahaya berlebih</td><td>21 deklarasi box-shadow</td><td>Satu titik fokus yang menyala, sisanya mati</td><td><span class="pill">diperbaiki</span></td></tr>
+<tr><td>R-10, kaca berlebih</td><td>7 pemakaian backdrop-filter</td><td>Satu pemakaian aktif di nav saat gulir</td><td><span class="pill">diperbaiki</span></td></tr>
+<tr><td>R-05, bento grid</td><td>Bento mosaic di beranda dan tentang</td><td>Grid dua kolom seragam, tidak ada mosaic</td><td><span class="pill">diperbaiki</span></td></tr>
+</tbody></table>
+<div class="report"><div class="kicker">Catatan audit</div><h2>Hasil pemeriksaan draf</h2><p class="note">Laporan lengkap: <a href="anti-slop/audit-001-2026-11-22.md">anti-slop/audit-001-2026-11-22.md</a></p><ul>
+<li>R-25 PASS, delapan pasangan warna diuji dengan contrast-check.py, semua di atas 4.5:1 untuk teks normal.</li>
+<li>R-03 PASS, grid satu kolom di 760px, tidak ada overflow horizontal pada lebar 390px dan 768px.</li>
+<li>R-35 PASS, tautan, akordion, filter, dan formulir diuji dengan browser, tidak ada galat konsol.</li>
+<li>R-17 PASS, tidak ada angka statistik. Angka yang tersisa hanya nomor bab dan tahun edisi, keduanya bukan klaim data.</li>
+<li>R-19 PASS, marquee dan loop orbit dimatikan di draf.</li>
+</ul><p class="note">Versi sesudah sudah tayang di halaman utama. Arsip versi lama disimpan di folder before. Laporan lengkap ada di audit.</p></div>
+</main>
+<footer><div class="wrap">NEURA, perbandingan antislop, dibangun di NEURA</div></footer>
+</body></html>

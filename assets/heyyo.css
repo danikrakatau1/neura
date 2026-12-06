@@ -1,0 +1,36 @@
+/* HEYYO — sudut sendiri, sengaja beda dari atlas NEURA */
+.heyyo-page{background:#080911}
+.heyyo-page .hero.hy-hero{position:relative;min-height:640px;padding:120px 0 90px;overflow:hidden;background:radial-gradient(900px 500px at 78% 8%,rgba(126,88,255,.22),transparent 65%),radial-gradient(700px 420px at 8% 90%,rgba(38,220,168,.14),transparent 60%),#080911}
+.heyyo-page .hy-grid-bg{position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:46px 46px;mask-image:linear-gradient(to bottom,#000,transparent 92%)}
+.heyyo-page .hy-hero-inner{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.heyyo-page .hy-badge{display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border:1px solid rgba(155,246,200,.35);border-radius:999px;color:#9bf6c8;font:600 11px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;margin-bottom:22px}
+.heyyo-page .hy-title{font:800 clamp(72px,11vw,150px)/.85 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:-.07em;margin:0;color:#f2f4ff;text-transform:uppercase}
+.heyyo-page .hy-title span{color:#9bf6c8}
+.heyyo-page .hy-lead{max-width:480px;margin:22px 0 28px;color:#b7bed4;font-size:16px;line-height:1.75}
+.heyyo-page .hy-actions{display:flex;flex-wrap:wrap;gap:12px}
+.heyyo-page .hy-btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 24px;border-radius:10px;background:#9bf6c8;color:#07100d;font:700 12px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;transition:transform .2s,box-shadow .2s;box-shadow:0 8px 30px rgba(155,246,200,.18)}
+.heyyo-page .hy-btn:hover{transform:translateY(-2px);box-shadow:0 12px 36px rgba(155,246,200,.3)}
+.heyyo-page .hy-btn.ghost{background:transparent;color:#d7dcf0;border:1px solid rgba(215,220,240,.25);box-shadow:none}
+.heyyo-page .hy-term{border:1px solid rgba(183,148,255,.28);border-radius:14px;background:#0d0f1a;box-shadow:0 30px 70px rgba(0,0,0,.45);overflow:hidden}
+.heyyo-page .hy-term-top{display:flex;align-items:center;gap:7px;padding:12px 16px;border-bottom:1px solid rgba(255,255,255,.08);background:#121526}
+.heyyo-page .hy-term-top i{width:9px;height:9px;border-radius:50%;background:#ff6b81;display:block}
+.heyyo-page .hy-term-top i:nth-child(2){background:#ffd166}
+.heyyo-page .hy-term-top i:nth-child(3){background:#9bf6c8}
+.heyyo-page .hy-term-top b{margin-left:8px;color:#8e96b4;font:500 11px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.08em}
+.heyyo-page .hy-term pre{margin:0;padding:22px;color:#d7dcf0;font:13px/1.9 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre-wrap}
+.heyyo-page .hy-p{color:#9bf6c8}
+.heyyo-page .hy-c{color:#b794ff}
+.heyyo-page .hy-section{padding:80px 0;background:#0b0d16;border-top:1px solid rgba(255,255,255,.06)}
+.heyyo-page .hy-sec-head span{color:#9bf6c8;font:700 11px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.18em;text-transform:uppercase}
+.heyyo-page .hy-sec-head h2{margin:12px 0 28px;color:#f2f4ff;font-size:clamp(28px,4vw,44px);font-weight:800;letter-spacing:-.03em}
+.heyyo-page .hy-tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.heyyo-page .hy-tile{display:block;padding:26px;border:1px solid rgba(255,255,255,.09);border-radius:14px;background:linear-gradient(160deg,#111423,#0c0e18);text-decoration:none;color:inherit;transition:transform .25s,border-color .25s}
+.heyyo-page .hy-tile:hover{transform:translateY(-4px);border-color:rgba(155,246,200,.45)}
+.heyyo-page .hy-tile b{color:#5c6484;font:700 12px ui-monospace,SFMono-Regular,Menlo,monospace}
+.heyyo-page .hy-tile h3{margin:18px 0 8px;color:#f2f4ff;font-size:22px}
+.heyyo-page .hy-tile p{margin:0;color:#aab2cc;font-size:14px;line-height:1.7}
+.heyyo-page .hy-cta{padding:70px 0;background:#080911;text-align:center;border-top:1px solid rgba(255,255,255,.06)}
+.heyyo-page .hy-cta h2{color:#f2f4ff;font-size:clamp(26px,4vw,40px);margin:12px 0 22px}
+.heyyo-page .hy-cta p{color:#aab2cc;margin-bottom:24px}
+.heyyo-page .footer{background:#0b0d16}
+@media(max-width:860px){.heyyo-page .hy-hero-inner{grid-template-columns:1fr;gap:36px}.heyyo-page .hy-tiles{grid-template-columns:1fr}.heyyo-page .hero.hy-hero{min-height:auto}}

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Model — Atlas NEURA</title><meta name="description" content="Perbandingan model kecerdasan buatan terkemuka: arsitektur, kekuatan, dan karakteristiknya.">
+<link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/cormorant-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css?v=menu1"></head>
+<body>
+<div id="progress"></div><div id="curtain"></div><div id="cursor-dot"></div><div id="cursor-ring"></div>
+<header class="nav" id="nav">
+  <a class="brand" href="index.html" data-scramble><span class="brand-mark"><span></span></span> NEURA<span class="gold">.</span></a>
+  <nav class="nav-links" id="nav-links"><a href="index.html">Beranda</a><a href="models.html">Model</a><a href="applications.html">Aplikasi</a><a href="future.html">Masa Depan</a><a href="about.html">Tentang</a></nav>
+  <a class="nav-cta" href="about.html">Masuk Atlas ↗</a><button class="burger" id="burger" aria-label="Menu">☰</button>
+</header>
+<main>
+<section class="hero" style="min-height:72vh;padding-bottom:60px">
+  <div class="hero-bg"><div class="orb a"></div><div class="orb c"></div><canvas id="neural"></canvas></div>
+  <div class="container" style="position:relative;z-index:2">
+    <div class="kicker reveal">02 — Model Atlas</div>
+    <h1 class="reveal" style="--d:80ms;font-size:clamp(3rem,7vw,6.4rem)">Tujuh <em class="grad">pikiran</em><br>yang membentuk dunia.</h1>
+    <p class="lead reveal" style="--d:160ms;margin-top:26px">Setiap model punya karakter. Ada yang cepat, ada yang dalam, ada yang terbuka untuk siapa saja. Saring, bandingkan, pahami.</p>
+  </div>
+</section>
+<section class="section tight">
+  <div class="container">
+    <div class="chips reveal" data-target="#model-grid">
+      <button class="chip active" data-filter="all">Semua</button><button class="chip" data-filter="reasoning">Reasoning</button><button class="chip" data-filter="multimodal">Multimodal</button><button class="chip" data-filter="open">Open Weight</button><button class="chip" data-filter="fast">Cepat</button>
+    </div>
+    <div class="model-grid" id="model-grid">
+      <article class="model reveal" data-cat="reasoning multimodal"><div class="model-head"><div class="model-logo">O</div><div><h3>GPT</h3><div class="maker">OpenAI</div></div></div><p>Pelopor model generatif modern. Kuat di penalaran, penulisan, dan ekosistem alat yang matang.</p><div class="meter"><span>Reasoning</span><span>96</span></div><div class="bar"><i style="--w:96%"></i></div><div class="meter"><span>Kecepatan</span><span>82</span></div><div class="bar"><i style="--w:82%"></i></div><div class="model-tags"><span>Reasoning</span><span>Multimodal</span><span>API</span></div></article>
+      <article class="model reveal" data-cat="reasoning fast"><div class="model-head"><div class="model-logo">C</div><div><h3>Claude</h3><div class="maker">Anthropic</div></div></div><p>Dikenal karena penalaran panjang, gaya tulis alami, dan kepatuhan terhadap konteks yang rumit.</p><div class="meter"><span>Reasoning</span><span>94</span></div><div class="bar"><i style="--w:94%"></i></div><div class="meter"><span>Kecepatan</span><span>78</span></div><div class="bar"><i style="--w:78%"></i></div><div class="model-tags"><span>Reasoning</span><span>Long Context</span></div></article>
+      <article class="model reveal" data-cat="multimodal fast"><div class="model-head"><div class="model-logo">G</div><div><h3>Gemini</h3><div class="maker">Google DeepMind</div></div></div><p>Kelahiran dari riset DeepMind. Multimodal sejak awal, dengan jendela konteks yang sangat lebar.</p><div class="meter"><span>Multimodal</span><span>97</span></div><div class="bar"><i style="--w:97%"></i></div><div class="meter"><span>Kecepatan</span><span>90</span></div><div class="bar"><i style="--w:90%"></i></div><div class="model-tags"><span>Multimodal</span><span>Cepat</span><span>1M Context</span></div></article>
+      <article class="model reveal" data-cat="open reasoning"><div class="model-head"><div class="model-logo">L</div><div><h3>Llama</h3><div class="maker">Meta</div></div></div><p>Bobot terbuka yang mengubah lanskap. Bisa dijalankan lokal, di-finetune, dan dibangun ulang siapa saja.</p><div class="meter"><span>Keterbukaan</span><span>100</span></div><div class="bar"><i style="--w:100%"></i></div><div class="meter"><span>Reasoning</span><span>84</span></div><div class="bar"><i style="--w:84%"></i></div><div class="model-tags"><span>Open Weight</span><span>Lokal</span></div></article>
+      <article class="model reveal" data-cat="reasoning open"><div class="model-head"><div class="model-logo">D</div><div><h3>DeepSeek</h3><div class="maker">DeepSeek AI</div></div></div><p>Spialisan di penalaran matematika dan kode, dengan efisiensi yang mengejutkan.</p><div class="meter"><span>Matematika</span><span>93</span></div><div class="bar"><i style="--w:93%"></i></div><div class="meter"><span>Efisiensi</span><span>91</span></div><div class="bar"><i style="--w:91%"></i></div><div class="model-tags"><span>Reasoning</span><span>Open Weight</span><span>Code</span></div></article>
+      <article class="model reveal" data-cat="fast multimodal"><div class="model-head"><div class="model-logo">M</div><div><h3>Mistral</h3><div class="maker">Mistral AI</div></div></div><p>Model Eropa yang ringkas dan tajam. Dioptimalkan untuk latensi rendah dan efisiensi sumber daya.</p><div class="meter"><span>Kecepatan</span><span>95</span></div><div class="bar"><i style="--w:95%"></i></div><div class="meter"><span>Efisiensi</span><span>92</span></div><div class="bar"><i style="--w:92%"></i></div><div class="model-tags"><span>Cepat</span><span>Open Weight</span></div></article>
+      <article class="model reveal" data-cat="fast multimodal"><div class="model-head"><div class="model-logo">G</div><div><h3>Grok</h3><div class="maker">xAI</div></div></div><p>Terhubung langsung dengan arus informasi real-time. Punya sisi humor dan cara pandang yang berbeda.</p><div class="meter"><span>Real-time</span><span>94</span></div><div class="bar"><i style="--w:94%"></i></div><div class="meter"><span>Kecepatan</span><span>88</span></div><div class="bar"><i style="--w:88%"></i></div><div class="model-tags"><span>Multimodal</span><span>Real-time</span></div></article>
+    </div>
+  </div>
+</section>
+<section class="cta-band"><div class="orb a"></div><div class="container">
+  <div class="kicker reveal" style="justify-content:center">Catatan Atlas</div>
+  <h2 class="reveal">Model bukan <span class="grad">tujuan.</span></h2>
+  <p class="lead reveal">Ia hanya kendaraan. Yang penting ke mana kita mengarahkannya — itu ada di halaman aplikasi.</p>
+  <div class="hero-actions reveal" style="justify-content:center;margin-top:32px"><a class="btn magnetic" href="applications.html"><span>Lihat Aplikasi</span><span class="arrow">↗</span></a></div>
+</div></section>
+</main>
+<footer class="footer"><div class="container"><div class="footer-grid">
+  <div><a class="brand" href="index.html"><span class="brand-mark"><span></span></span> NEURA<span class="gold">.</span></a><p class="about-txt">Atlas independen tentang kecerdasan buatan. Dibuat untuk yang ingin mengerti, bukan sekadar memakai.</p></div>
+  <div><h4>Navigasi</h4><ul><li><a href="index.html">Beranda</a></li><li><a href="models.html">Model</a></li><li><a href="applications.html">Aplikasi</a></li><li><a href="future.html">Masa Depan</a></li><li><a href="about.html">Tentang</a></li></ul></div>
+  <div><h4>Sinyal</h4><ul><li><a href="about.html">Manifesto</a></li><li><a href="about.html">Kontak</a></li><li><a href="models.html">Perbandingan</a></li><li><a href="future.html">Etika</a></li></ul></div>
+</div><div class="wordmark">NEURA</div><div class="footer-bottom"><span>© <span id="year">2026</span> NEURA ATLAS</span><span>Dibangun di sg-main · Caddy + HTTPS</span><span>Intelligence, mapped.</span></div></div></footer>
+<button id="to-top" aria-label="Ke atas">↑</button><script src="assets/app.js?v=menu1"></script>
+</body></html>
